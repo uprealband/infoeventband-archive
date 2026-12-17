@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "upstream": {
     "repository": "uprealband/perjalanan-band-indie",
-    "main_sha": "28b917dabf7bf6de5564b9444bf275c5445d5917",
+    "main_sha": "661486820f882f223fc898e8d6a2d6a0da4e3282",
     "blog_feed": "https://www.uprealband.com/feeds/posts/default?alt=json&max-results=50"
   },
   "candidates": [
